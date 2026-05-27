@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "Bash(cargo install *)",
+      "Bash(flutter_rust_bridge_codegen integrate *)",
+      "Bash(flutter_rust_bridge_codegen --help)",
+      "Bash(cargo check *)",
+      "Bash(cargo doc *)",
+      "Read(//Users/coonooo/.cargo/registry/src/**)",
+      "WebFetch(domain:docs.rs)",
+      "Bash(flutter_rust_bridge_codegen generate *)",
+      "Bash(dart analyze *)"
+    ]
+  }
+}
